@@ -6,8 +6,8 @@ import org.mapstruct.Mapping;
 import es.etg.daw.dawes.store.componente.application.command.CreateComponenteCommand;
 import es.etg.daw.dawes.store.componente.application.command.EditComponenteCommand;
 import es.etg.daw.dawes.store.componente.domain.model.Componente;
-import es.etg.daw.dawes.store.componente.infraestructure.web.mvc.dto.ComponenteRequest;
-import es.etg.daw.dawes.store.componente.infraestructure.web.mvc.dto.ComponenteResponse;
+import es.etg.daw.dawes.store.componente.infraestructure.web.rest.dto.ComponenteRequest;
+import es.etg.daw.dawes.store.componente.infraestructure.web.rest.dto.ComponenteResponse;
 
 
 @Mapper(componentModel = "spring")

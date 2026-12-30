@@ -1,4 +1,4 @@
-package es.etg.daw.dawes.store.componente.infraestructure.web.mvc.dto;
+package es.etg.daw.dawes.store.componente.infraestructure.web.rest.dto;
 
 import es.etg.daw.dawes.store.componente.infraestructure.web.validation.NombradoComponente;
 import jakarta.validation.constraints.Max;
